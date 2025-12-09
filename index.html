@@ -1,0 +1,90 @@
+<IDOCTYPE html>
+<html lang-"en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title`Document</title>
+<style>
+body {
+display: flex;
+margin: 0;
+padding:
+height: 100vh;
+align-items: center;
+justify-content: center;}
+
+.container{
+display: grid;
+height: 720px;
+width: 760px;
+background-color: black;
+grid-template-columns: 200px 60px 30px 200px 10px 100px 100px;
+grid-template-rows: 160px 50px 180px 100px 20px 160px 130px;
+gap: 10px;
+.box{
+background-color: white;}
+
+.blue{
+background-color: blue;
+grid-column: span 2;
+grid-row: span 2;}
+
+.white1{
+grid-column: span 4;}
+
+.whitelongright{
+grid-row: span 4;}
+
+.whitemiddle{
+grid-row: span 2;
+grid-column: span 2;}
+
+.whitelongleft{
+grid-row: span 3;}
+
+.whitesmall{
+grid-row: span 2;
+grid-column: span 2;}
+
+.whitebottoml{
+grid-column: span 2;
+grid-row: span 2;}
+
+.whitebottom2{
+grid-column: span 3;
+grid-row: span 2;}
+
+.yellowmiddle{
+background-color: yellow;
+grid-column: span 2;
+grid-row: span 2;}
+
+.yellowbottomleft{
+background-color: yellow;
+grid-column: span 3;}
+
+.red{
+background-color: red;
+grid-column: span 3;}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="box blue">1</div>
+<div class="box white1">2</div>
+<div class="box whitelongright">3</div>
+<div class="box yellowmiddle">4</div>
+<div class="box whitemiddle">5</div>
+<div class="box whitelongleft">5</div>
+<div class="box">6</div>
+
+
+<div class="box whitesmall">0</div>
+<div class="box red">1</div>
+<div class="box whitebottom1" >2</div>
+<div class="box whitebottom2" >3</div>
+<div class="box yellowbottomleft">4</div>
+<div class="box "></div>
+</div>
+</body>
+ </html>
